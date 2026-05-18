@@ -1,0 +1,20 @@
+import pandas as pd
+
+data = {
+    "ID": [1,2,3,4,5,6,7,8,9,10],
+    "Nom": ["Ali","Sara","Youssef","Lina","Omar","Salma","Karim","Nadia","Hamza","Imane"],
+    "Age": [28,32,26,30,35,29,40,27,31,33],
+    "Ville": ["Rabat","Casablanca","Fès","Marrakech","Tanger","Rabat","Casablanca","Fès","Marrakech","Tanger"],
+    "Salaire": [8000,9500,7000,8800,11000,7800,12000,7200,9100,9700],
+    "Département": ["IT","RH","Finance","Marketing","IT","Finance","Direction","RH","Marketing","IT"],
+    "Date_Embauche": ["2021-03-15","2019-07-10","2022-01-20","2020-11-05","2018-06-12",
+                      "2021-09-01","2015-02-18","2022-05-25","2020-03-30","2019-12-11"],
+    "Sexe": ["M","F","M","F","M","F","M","F","M","F"],
+    "Performance": [4.5,4.2,3.8,4.7,4.9,4.1,4.8,3.9,4.3,4.6],
+    "Bonus": [1200,1500,800,1300,2000,900,2500,850,1400,1600],
+    "Télétravail": ["Oui","Non","Oui","Oui","Non","Oui","Non","Oui","Oui","Non"]
+}
+
+df = pd.DataFrame(data)
+df.to_excel("data/employes.xlsx", index=False)
+print("Fichier créé !")
